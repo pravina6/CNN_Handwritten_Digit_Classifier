@@ -10,7 +10,8 @@
 
 ## 🌐 Live Application
 
-![Streamlit](https://cnnhandwrittendigitclassifier-j4fmppohhawkzpdbtv37hk.streamlit.app/)
+https://cnnhandwrittendigitclassifier-j4fmppohhawkzpdbtv37hk.streamlit.app/
+
 
 Explore handwritten digit recognition using Deep Learning, Computer Vision, and an interactive Streamlit application.
 
